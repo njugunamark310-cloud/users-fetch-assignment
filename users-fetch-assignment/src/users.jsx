@@ -1,5 +1,11 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 function Users() {
+    const [users, setUsers] = useState([]);
+    const [loading, setLoading] = useState(true);
+    const [error, setError] = useState("")
+    useEffect(() => {
+
+    }, []);
     return (
         <div>
             <h1>Users List</h1>
