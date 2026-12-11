@@ -34,9 +34,15 @@ function Users() {
     return (
         <div>
             <h1>Users List</h1>
+
+            {users.map((user) => (
+                <div key={user.id}>
+                    <h2>{user.name}</h2>
+                    <p>Email: {user.email}</p>
+                    <p>City: {user.address.city}</p>
+                </div>
+            ))}
         </div>
     );
-
 }
-
 export default Users;
