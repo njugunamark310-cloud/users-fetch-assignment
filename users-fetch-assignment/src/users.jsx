@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import "./Users.css";
 function Users() {
     const [users, setUsers] = useState([]);
     const [loading, setLoading] = useState(true);
@@ -30,18 +31,22 @@ function Users() {
     if (error) {
         return <p>Error: </p>;
     }
-    return (
-        <div>
-            <h1>Users List</h1>
+    
+return (
+    <div className="users-container">
+        <h1>Users Directory</h1>
+        <p className="subtitle">Explore our registered users</p>
 
+        <div className="users-grid">
             {users.map((user) => (
-                <div key={user.id}>
+                <div className="user-card" key={user.id}>
                     <h2>{user.name}</h2>
-                    <p>Email: {user.email}</p>
-                    <p>City: {user.address.city}</p>
+                    <p><strong>Email:</strong> {user.email}</p>
+                    <p><strong>City:</strong> {user.address.city}</p>
                 </div>
             ))}
         </div>
-    );
+    </div>
+);
 }
 export default Users;
