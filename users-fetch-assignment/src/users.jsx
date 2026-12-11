@@ -5,6 +5,17 @@ function Users() {
     const [error, setError] = useState("")
     useEffect(() => {
          fetch("https://jsonplaceholder.typicode.com/users");
+        .then((response) => response.json())
+        .then((data) => {
+            setUsers(data);
+            setLoading(false);
+            
+        })
+        .catch((error) => {
+            setError(error.message);
+            setLoading(false);
+        });
+
     }, []);
     return (
         <div>
