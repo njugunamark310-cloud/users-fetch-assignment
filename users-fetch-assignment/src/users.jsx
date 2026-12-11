@@ -4,7 +4,7 @@ function Users() {
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState("")
     useEffect(() => {
-
+         fetch("https://jsonplaceholder.typicode.com/users");
     }, []);
     return (
         <div>
