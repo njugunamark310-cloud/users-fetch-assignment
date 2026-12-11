@@ -5,3 +5,7 @@
     margin: 10px 0;
     border-radius: 5px;
 }
+
+.user-card h2 {
+    color:  #2563eb;
+}
