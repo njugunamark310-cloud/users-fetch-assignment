@@ -17,6 +17,14 @@ function Users() {
         });
 
     }, []);
+
+    if (loading) {
+        return <p>Loading users...</p>
+    }
+
+    if (error) {
+        return <p>Error: </p>;
+    }
     return (
         <div>
             <h1>Users List</h1>
