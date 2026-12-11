@@ -1,16 +1,64 @@
-# React + Vite
+# Users Fetch Assignment
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React application that fetches user information from the JSONPlaceholder API and displays it in a user directory.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Fetches user data from an external API.
+- Displays user names, email addresses, and cities.
+- Shows a loading message while data is being fetched.
+- Displays an error message when a request fails.
+- Basic CSS styling for a clean layout.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- CSS
+- Vite
+- JSONPlaceholder API
 
-## Expanding the ESLint configuration
+## API Endpoint
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+`https://jsonplaceholder.typicode.com/users`
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone git@github.com:njugunamark310-cloud/users-fetch-assignment.git
+```
+
+Navigate into the project directory:
+
+```bash
+cd users-fetch-assignment
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Project Structure
+
+```text
+src/
+├── App.jsx
+├── Users.jsx
+├── Users.css
+├── index.css
+└── main.jsx
+```
+
+## Author
+
+Mark
